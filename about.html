@@ -1,18 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Learn about Wavetron LLC, independent BMS and EPMS experts for mission-critical facilities.">
-  <meta name="theme-color" content="#0B0C0E">
+  <meta name="theme-color" content="#ffffff">
   <title>About Us | Wavetron LLC</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="index.html" class="brand" aria-label="Wavetron LLC home">
-        <img class="brand-mark" src="wavetron logo.png" alt="Wavetron logo">
+        <img class="brand-mark" src="wavetron-logo.png" alt="">
         <span class="brand-divider" aria-hidden="true"></span>
         <span class="brand-copy">
           <strong>WAVETRON LLC</strong>
@@ -21,26 +25,90 @@
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="index.html">HOME</a>
-        <a href="services.html">SERVICES</a>
-        <a href="about.html" class="active" aria-current="page">ABOUT US</a>
-        <a href="contact.html">CONTACT</a>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html" class="active" aria-current="page">About Us</a>
+        <a href="contact.html" class="nav-cta">Get in Touch</a>
       </nav>
     </div>
   </header>
-  <main>
-    <section class="page-hero about-hero"><div class="container page-hero-copy"><p class="eyebrow eyebrow-lined">ABOUT US</p><h1>The Wavetron Story</h1><p>Independent BMS/EPMS expertise focused on performance, reliability, and operational efficiency for mission-critical facilities.</p></div></section>
-    <section class="about-content section-pad"><div class="container">
-      <div class="about-split"><div class="about-company"><p class="eyebrow">OUR COMPANY</p><h2>Built for Mission-Critical Environments</h2><p>Wavetron LLC is a controls consulting firm specializing in BMS/EPMS for data centers and other critical facilities. We bridge the gap between design, construction, and operations with independent, hands-on expertise focused on dependable system performance.</p><p>From commissioning and integration through turnover, we help project teams identify issues early, make informed decisions, and deliver systems that are ready for the demands of day-to-day operations.</p></div>
-        <div class="story-list">
-          <div><svg class="line-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="9"/><circle cx="24" cy="24" r="2"/><path d="M24 2v5M24 41v5M2 24h5M41 24h5"/></svg><p><strong>OUR FOCUS</strong><small>Controls, integration, commissioning, and operational performance for critical environments.</small></p></div>
-          <div><svg class="line-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="m24 4 17 10v20L24 44 7 34V14zM7 14l17 10 17-10M24 24v20M15 9l17 10"/></svg><p><strong>OUR APPROACH</strong><small>Independent, detail-driven, and solutions-oriented—with practical guidance at every stage.</small></p></div>
-          <div><svg class="line-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 39h34M11 35V23h7v12M21 35V15h7v20M31 35V8h7v27"/><path d="m10 17 9-7 8 2 11-8"/></svg><p><strong>OUR GOAL</strong><small>Reliable systems, fewer issues, and long-term efficiency for our clients.</small></p></div>
-        </div></div>
-      <div class="founder-grid"><div class="founder-photo" role="img" aria-label="Portrait of Wavetron founder Justin Nottingham"></div><div class="founder-copy"><p class="eyebrow">FOUNDER</p><h2>Justin Nottingham</h2><h3>OWNER / CEO</h3><p>Justin founded Wavetron LLC to bring a more focused, hands-on approach to BMS/EPMS consulting in the data center industry. With nearly a decade of experience in controls, commissioning, and critical facilities, he works closely with project teams to help deliver reliable systems.</p><p>Justin is passionate about system reliability, operational efficiency, and building strong, long-term partnerships with clients and project teams. His approach is grounded in technical detail, clear communication, and practical results.</p></div></div>
-    </div></section>
-    <section class="cta-band"><div class="container cta-inner"><div><p class="eyebrow">START A CONVERSATION</p><h2>Let’s discuss your facility priorities.</h2></div><a href="contact.html" class="btn btn-primary">GET IN TOUCH <span aria-hidden="true">→</span></a></div></section>
+
+  <main id="main">
+    <section class="page-hero about-hero">
+      <div class="container page-hero-copy">
+        <p class="eyebrow">About us</p>
+        <h1>The Wavetron story</h1>
+        <p>Independent BMS/EPMS expertise focused on performance, reliability, and operational efficiency for mission-critical facilities.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Our company</p>
+          <h2>Built for mission-critical environments</h2>
+          <p>Wavetron LLC is a controls consulting firm specializing in BMS/EPMS for data centers and other critical facilities. We bridge the gap between design, construction, and operations with independent, hands-on expertise focused on dependable system performance.</p>
+          <p>From commissioning and integration through turnover, we help project teams identify issues early, make informed decisions, and deliver systems that are ready for the demands of day-to-day operations.</p>
+        </div>
+        <div class="story-list reveal">
+          <div class="story-item"><svg class="line-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="9"/><circle cx="24" cy="24" r="2"/><path d="M24 2v5M24 41v5M2 24h5M41 24h5"/></svg><p><strong>Our focus</strong><span>Controls, integration, commissioning, and operational performance for critical environments.</span></p></div>
+          <div class="story-item"><svg class="line-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="m24 4 17 10v20L24 44 7 34V14zM7 14l17 10 17-10M24 24v20M15 9l17 10"/></svg><p><strong>Our approach</strong><span>Independent, detail-driven, and solutions-oriented, with practical guidance at every stage.</span></p></div>
+          <div class="story-item"><svg class="line-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 39h34M11 35V23h7v12M21 35V15h7v20M31 35V8h7v27"/><path d="m10 17 9-7 8 2 11-8"/></svg><p><strong>Our goal</strong><span>Reliable systems, fewer issues, and long-term efficiency for our clients.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad alt-bg">
+      <div class="container founder-grid">
+        <div class="founder-photo reveal" role="img" aria-label="Portrait of Wavetron founder Justin Nottingham"></div>
+        <div class="founder-copy reveal">
+          <p class="eyebrow">Founder</p>
+          <h2>Justin Nottingham</h2>
+          <h3>OWNER / CEO</h3>
+          <p>Justin founded Wavetron LLC to bring a more focused, hands-on approach to BMS/EPMS consulting in the data center industry. With nearly a decade of experience in controls, commissioning, and critical facilities, he works closely with project teams to help deliver reliable systems.</p>
+          <p>Justin is passionate about system reliability, operational efficiency, and building strong, long-term partnerships with clients and project teams. His approach is grounded in technical detail, clear communication, and practical results.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner reveal">
+        <div>
+          <h2>Let's discuss your facility priorities.</h2>
+          <p>Independent expertise, clear communication, and practical next steps.</p>
+        </div>
+        <a href="contact.html" class="btn btn-dark">Get in Touch <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><p>© <span id="year">2026</span> WAVETRON LLC</p><p>EFFICIENCY REDEFINED</p></div></footer><script src="script.js"></script>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" aria-label="Wavetron LLC home">
+            <img class="brand-mark" src="wavetron-logo.png" alt="">
+            <span class="brand-divider" aria-hidden="true"></span>
+            <span class="brand-copy"><strong>WAVETRON LLC</strong><small>EFFICIENCY REDEFINED</small></span>
+          </a>
+          <p>Independent BMS/EPMS consulting for data centers and mission-critical facilities.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul><li><a href="services.html">Commissioning &amp; QA/QC</a></li><li><a href="services.html">BMS/EPMS Performance</a></li><li><a href="services.html">Integration &amp; Testing</a></li><li><a href="services.html">Owner &amp; Ops Support</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul><li><a href="mailto:jnottingham@wavetron.net">jnottingham@wavetron.net</a></li><li><a href="contact.html">Send a message</a></li></ul>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>© <span class="js-year">2026</span> Wavetron LLC. All rights reserved.</p><p>Efficiency Redefined</p></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
